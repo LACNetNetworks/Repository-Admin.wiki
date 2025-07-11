@@ -1,4 +1,4 @@
-# 📘 Procedimiento de Gestión de Repositorios en GitHub
+# 📘 Procedimiento de Gestión de Repositorios
 
 ## 1. Objetivo
 Establecer una política clara, segura y auditable para la creación, administración, migración y control de acceso a repositorios en GitHub, para proyectos <b>LACChain y LACNet</b>.
